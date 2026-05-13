@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>7 Days Challenge Poster</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins',sans-serif;
+    }
+
+    body{
+      background:linear-gradient(135deg,#0f172a,#1e293b);
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      min-height:100vh;
+      padding:20px;
+      color:white;
+    }
+
+    .poster{
+      width:950px;
+      background:rgba(255,255,255,0.05);
+      border:1px solid rgba(255,255,255,0.08);
+      border-radius:30px;
+      padding:40px;
+      position:relative;
+      overflow:hidden;
+      backdrop-filter:blur(12px);
+      box-shadow:0 20px 40px rgba(0,0,0,0.4);
+    }
+
+    .circle{
+      position:absolute;
+      width:250px;
+      height:250px;
+      background:rgba(56,189,248,0.15);
+      border-radius:50%;
+      top:-70px;
+      right:-70px;
+    }
+
+    .badge{
+      display:inline-block;
+      background:#22c55e;
+      color:white;
+      padding:8px 18px;
+      border-radius:999px;
+      font-size:14px;
+      font-weight:600;
+      margin-bottom:20px;
+    }
+
+    h1{
+      font-size:52px;
+      line-height:1.1;
+      margin-bottom:15px;
+    }
+
+    h1 span{
+      color:#38bdf8;
+    }
+
+    .subtitle{
+      color:#cbd5e1;
+      font-size:17px;
+      line-height:1.7;
+      margin-bottom:30px;
+      max-width:700px;
+    }
+
+    .mentor-box{
+      display:flex;
+      align-items:center;
+      gap:20px;
+      background:rgba(255,255,255,0.06);
+      padding:18px;
+      border-radius:20px;
+      margin-bottom:30px;
+      border:1px solid rgba(255,255,255,0.08);
+    }
+
+    .mentor-box img{
+      width:120px;
+      height:120px;
+      object-fit:cover;
+      border-radius:20px;
+      background:white;
+    }
+
+    .mentor-info h2{
+      font-size:28px;
+      margin-bottom:5px;
+    }
+
+    .mentor-info p{
+      color:#cbd5e1;
+      line-height:1.6;
+    }
+
+    .days{
+      display:grid;
+      grid-template-columns:repeat(2,1fr);
+      gap:15px;
+      margin-bottom:35px;
+    }
+
+    .day{
+      background:rgba(255,255,255,0.08);
+      padding:18px;
+      border-radius:18px;
+      border:1px solid rgba(255,255,255,0.08);
+      font-size:15px;
+      line-height:1.6;
+    }
+
+    .day strong{
+      color:#38bdf8;
+      display:block;
+      margin-bottom:5px;
+      font-size:17px;
+    }
+
+    .buttons{
+      display:flex;
+      gap:20px;
+      flex-wrap:wrap;
+      margin-top:20px;
+    }
+
+    .btn{
+      text-decoration:none;
+      padding:14px 26px;
+      border-radius:14px;
+      font-weight:700;
+      transition:0.3s;
+    }
+
+    .register{
+      background:#38bdf8;
+      color:#0f172a;
+    }
+
+    .whatsapp{
+      background:#22c55e;
+      color:white;
+    }
+
+    .btn:hover{
+      transform:translateY(-3px);
+    }
+
+    .note{
+      margin-top:20px;
+      color:#cbd5e1;
+      font-size:14px;
+    }
+
+    @media(max-width:768px){
+
+      .poster{
+        padding:25px;
+      }
+
+      h1{
+        font-size:38px;
+      }
+
+      .mentor-box{
+        flex-direction:column;
+        text-align:center;
+      }
+
+      .days{
+        grid-template-columns:1fr;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <div class="poster">
+
+    <div class="circle"></div>
+
+    <div class="badge">🔥 FREE LIVE CHALLENGE</div>
+
+    <h1>
+      🚀 7 Days <span>Web Design Challenge</span>
+    </h1>
+
+    <p class="subtitle">
+      Learn HTML, CSS, Responsive Design, Git, GitHub, Hosting, AI Tools & Build Real Projects from Scratch.
+    </p>
+
+    <!-- Mentor Section -->
+
+    <div class="mentor-box">
+
+      <!-- Replace image path -->
+      <img src="myphoto.png" alt="Mentor">
+
+      <div class="mentor-info">
+        <h2>Muthu Kumar</h2>
+        <p>
+          Full Stack Developer <br>
+          Founder - TECH DREW
+        </p>
+      </div>
+
+    </div>
+
+    <!-- Days -->
+
+    <div class="days">
+
+      <div class="day">
+        <strong>Day 1 & 2</strong>
+        HTML Fundamentals
+      </div>
+
+      <div class="day">
+        <strong>Day 3 & 4</strong>
+        CSS + Responsive Design
+      </div>
+
+      <div class="day">
+        <strong>Day 5</strong>
+        Git, GitHub & Hosting
+      </div>
+
+      <div class="day">
+        <strong>Day 6</strong>
+        AI Tools for Designers & Developers
+      </div>
+
+      <div class="day">
+        <strong>Day 7</strong>
+        Final Real-Time Project
+      </div>
+
+    </div>
+
+    <!-- Buttons -->
+
+    <div class="buttons">
+
+ <a href="" target="_blank" class="btn register">
+        May 18 - May 25<br>
+        6.30pm - 7.30pm
+      </a>
+      <!-- Replace with your Google Form link -->
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSe7PjX6lkOY8q2sG6S674ZSO551KA61b7LHf3BSHGjgSuh4WQ/viewform?usp=dialog" target="_blank" class="btn register">
+        Register Now 
+      </a>
+
+      <!-- Replace with your WhatsApp community link -->
+      <a href="https://chat.whatsapp.com/C63FqRW1ep73xLTT5CsB9S" target="_blank" class="btn whatsapp">
+        Join WhatsApp For Live Link
+      </a>
+
+    </div>
+
+    <p class="note">
+      📢 After registration join the WhatsApp community for live session links and event updates.
+    </p>
+
+  </div>
+
+</body>
+</html>
